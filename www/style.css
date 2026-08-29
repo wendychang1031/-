@@ -1,0 +1,84 @@
+body {
+  font-family: "Microsoft JhengHei", sans-serif;
+  background: #f7f8fc;
+  color: #333;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  max-width: 960px;
+  margin: auto;
+  padding: 20px;
+}
+
+h2, h3 {
+  color: #2c3e50;
+}
+
+.score-wrapper {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.left {
+  flex: 1;
+  min-width: 250px;
+  background: #ecf0f1;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.right {
+  flex: 2;
+  min-width: 300px;
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 0 8px rgba(0, 0, 0, 0.1);
+}
+
+label {
+  display: block;
+  margin-bottom: 12px;
+}
+
+input[type="number"] {
+  width: 80px;
+  padding: 6px;
+  margin-left: 8px;
+}
+
+.warning {
+  color: red;
+  font-size: 0.85em;
+  margin-left: 8px;
+}
+
+.total {
+  margin-top: 20px;
+  font-weight: bold;
+  font-size: 1.2em;
+}
+
+button {
+  margin-top: 20px;
+  padding: 10px 20px;
+  background: #3498db;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #2980b9;
+}
+
+/* RWD */
+@media (max-width: 768px) {
+  .score-wrapper {
+    flex-direction: column;
+  }
+}
